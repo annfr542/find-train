@@ -68,7 +68,7 @@ def main() -> int:
                     break
                 page.locator("#d-next").click()
                 page.wait_for_timeout(200)
-            page.locator("label").filter(has_text="29").nth(1).click()
+            page.locator("label").filter(has_text="28").nth(1).click()
 
             page.get_by_role("button", name="Sök resa").click()
             page.wait_for_timeout(3000)
